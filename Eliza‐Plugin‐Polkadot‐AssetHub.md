@@ -18,7 +18,7 @@ The standout value of `eliza-polkadot-assethub` lies in packaging the most frequ
 
 ## 2. The Team Behind the Plugin
 - **Team Name**: ChainSupport Labs
-- **Core Member**: weimeme — nearly two years of Substrate experience, seven years in Ethereum, previously worked on the cross-chain bridge Orbiter, and very familiar with Layer 2 and on-chain security.
+- **Core Member**: weimeme — nearly three years of Substrate experience, seven years in Ethereum, previously worked on the cross-chain bridge Orbiter, and very familiar with Layer 2 and on-chain security.
 - **Long-Term Plan**: Continue delivering foundational tools for the Polkadot ecosystem and submit contributions back to https://github.com/elizaOS/eliza so that more developers can benefit directly.
 
 ## 3. Product Positioning and Vision
