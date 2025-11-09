@@ -3,6 +3,19 @@
 ## 1. Introduction: The Golden Intersection of AI and Blockchain
 As AI reshapes our lives at exponential speed, developers are looking for products that better understand users and simplify every interaction. Polkadot, one of the most significant decentralized networks, is seeking its own path to merge deeply with AI. `@chainsupport/eliza-polkadot-assethub`, created by ChainSupport Labs, packages the core capabilities of Asset Hub—wallets, assets, messaging, and data—into an Eliza OS plugin. It equips Discord, Telegram, and game NPC scenarios with native on-chain functionality so that Polkadot can be used by mainstream AI agents and end users alike.
 
+### Background Perspective
+This month, NVIDIA’s market cap briefly surged to $5 trillion USD. We are witnessing AI grow at an exponential pace—year over year and even month over month—across both software and hardware. Perhaps next month, or perhaps next year, AI will completely change our way of life. At this pivotal moment, the real question is no longer whether to adopt AI, but how to make smarter use of AI so our products better understand users and streamline every interaction.
+
+As one of the most important decentralized networks, Polkadot is taking on an increasingly vital role—not just as a technological innovator, but as an engine for new use cases. These innovations will shape Polkadot’s future. In the age of AI, maintaining technical leadership and visibility among AI developers is both a technical and strategic challenge for Polkadot.
+
+### Why ElizaOS Matters
+ElizaOS is an all-in-one, extensible platform for building and deploying AI applications. Whether you are creating advanced chatbots, autonomous agents for business automation, or intelligent NPCs for games, Eliza provides all the tools needed for rapid prototyping and scalable expansion. Its modular architecture, powerful CLI, and rich web interface give you full control over the development, deployment, and management lifecycle of your agents.
+
+ElizaOS is deeply integrated with social platforms and blockchains, and its developer community is extremely active—Eliza is already widely used in many blockchain projects. By combining Polkadot with ElizaOS, the ecosystem can spark new AI-driven innovations while reducing the workload for developers, helping Polkadot gain greater recognition in the AI world.
+
+### Why This Plugin Is Critical
+The standout value of `eliza-polkadot-assethub` lies in packaging the most frequently used interactions with the Polkadot chain—such as transfers and balance queries—into a single plugin. It also embraces social scenarios by enabling encrypted memo transfers on-chain, making private messaging between accounts possible. This capability is indispensable for social applications and helps integrate Polkadot more seamlessly with Discord, Telegram, and similar platforms. With deep Subscan integration, the plugin can surface increasingly rich data, so users can quickly access trustworthy on-chain information directly within Eliza.
+
 ## 2. The Team Behind the Plugin
 - **Team Name**: ChainSupport Labs
 - **Core Member**: weimeme — nearly two years of Substrate experience, seven years in Ethereum, previously worked on the cross-chain bridge Orbiter, and very familiar with Layer 2 and on-chain security.
@@ -118,12 +131,21 @@ const messageResult = await runtime.executeAction('SEND_MESSAGE', {
 - Provides `.npmignore`, `tsconfig.json`, `README.md`, and `PUBLISHING.md` for seamless builds and releases.
 - `package.json` includes `files`, `keywords`, `repository`, `bugs`, and `homepage`, so it’s ready for npm publication out of the box.
 
-## 10. Future Roadmap (Highlights)
+## 10. Project Components and Companion Repositories
+- **`eliza-plugin-dot`**: Core implementation offering the primary services and actions for interacting with Polkadot chains. Repository: https://github.com/ChainSupport/eliza-plugin-dot
+- **`Eliza-Polkadot-Assethub-AI-Agent`**: A ready-to-run Eliza agent bundled with this plugin; it exercises every feature and demonstrates integration best practices so you can adapt them quickly. Repository: https://github.com/ChainSupport/eliza
+- **`eliza-dot-aes`**: Shared AES toolkit that powers memo encryption for the Polkadot ecosystem. Repository: https://github.com/ChainSupport/eliza-dot-aes
+
+## 11. Developer Resources
+- Quickstart documentation: https://docs.elizaos.ai/quickstart
+- Reference implementation: https://github.com/ChainSupport/eliza
+
+## 12. Future Roadmap (Highlights)
 - Deeper integration with DEX platforms to surface staking APR, AMM APR, and more metrics.
 - Aggregated swap capabilities, enabling users to review market data and execute trades from a single agent.
 - Additional demo bots and templates to help new developers go live quickly.
 
-## 11. Learn More and Contact
+## 13. Learn More and Contact
 - Code repository: https://github.com/ChainSupport/eliza-plugin-dot.git
 - Demo agent: https://github.com/ChainSupport/eliza
 - Contact email: weimeme067@gmail.com
